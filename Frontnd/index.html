@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin File System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📂 Admin File Manager</h1>
+
+<!-- Upload -->
+<div class="card">
+  <h2>Upload File</h2>
+
+  <input type="file" id="fileInput">
+  <p class="note">รองรับไฟล์ไม่เกิน 5MB</p>
+
+  <img id="preview" width="200">
+
+  <br>
+  <button id="uploadBtn" onclick="uploadFile()">Upload</button>
+</div>
+
+<!-- File list -->
+<div class="card">
+  <h2>Files on Server</h2>
+  <ul id="fileList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
